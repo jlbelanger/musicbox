@@ -1,7 +1,7 @@
 import { addPlay, addSkip, updateSong } from '../../helpers/update.js';
 import { nextSong, selectCurrentQueueIndex } from '../../slices/app.js';
 import { useDispatch, useSelector } from 'react-redux';
-import NextIcon from '../../../svg/next.svg?react'; // eslint-disable-line import/no-unresolved
+import NextIcon from '../../../svg/next.svg?react';
 import scrobble from '../../helpers/lastfm.js';
 import Storage from '../../helpers/Storage.js';
 

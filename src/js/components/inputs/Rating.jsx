@@ -1,6 +1,6 @@
 import '../../../css/components/inputs/Rating.css';
 import PropTypes from 'prop-types';
-import StarIcon from '../../../svg/star.svg?react'; // eslint-disable-line import/no-unresolved
+import StarIcon from '../../../svg/star.svg?react';
 
 export default function Rating({ onChange, value = 0 }) {
 	const onClick = (e) => {

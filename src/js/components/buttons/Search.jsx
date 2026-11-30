@@ -1,6 +1,6 @@
 import { selectSearch, toggleSearch } from '../../slices/app.js';
 import { useDispatch, useSelector } from 'react-redux';
-import SeachIcon from '../../../svg/search.svg?react'; // eslint-disable-line import/no-unresolved
+import SeachIcon from '../../../svg/search.svg?react';
 
 export default function Search() {
 	const dispatch = useDispatch();

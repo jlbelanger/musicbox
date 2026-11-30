@@ -2,9 +2,9 @@ import '../../css/components/Volume.css';
 import Range from './Range.jsx';
 import Storage from '../helpers/Storage.js';
 import { useState } from 'react';
-import VolumeHighIcon from '../../svg/volume-high.svg?react'; // eslint-disable-line import/no-unresolved
-import VolumeLowIcon from '../../svg/volume-low.svg?react'; // eslint-disable-line import/no-unresolved
-import VolumeOffIcon from '../../svg/volume-off.svg?react'; // eslint-disable-line import/no-unresolved
+import VolumeHighIcon from '../../svg/volume-high.svg?react';
+import VolumeLowIcon from '../../svg/volume-low.svg?react';
+import VolumeOffIcon from '../../svg/volume-off.svg?react';
 
 export default function Volume() {
 	const [volume, setVolume] = useState(Storage.get('volume', 1.0));

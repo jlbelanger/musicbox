@@ -1,12 +1,12 @@
 import { chooseSong, editSong, playNext, populateQueue } from './slices/app.js';
-import { getDatetimeFormat } from './helpers/datetime.js';
 import { DateTime } from 'luxon';
+import { getDatetimeFormat } from './helpers/datetime.js';
 import { renderToString } from 'react-dom/server';
 import Storage from './helpers/Storage.js';
 import store from './store.js';
 import { TabulatorFull as Tabulator } from 'tabulator-tables';
-import VolumeHighIcon from '../svg/volume-high.svg?react'; // eslint-disable-line import/no-unresolved
-import VolumeOffIcon from '../svg/volume-off.svg?react'; // eslint-disable-line import/no-unresolved
+import VolumeHighIcon from '../svg/volume-high.svg?react';
+import VolumeOffIcon from '../svg/volume-off.svg?react';
 
 // Required for Tabulator.
 window.luxon = DateTime;

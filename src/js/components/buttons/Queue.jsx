@@ -1,4 +1,4 @@
-import QueueIcon from '../../../svg/queue.svg?react'; // eslint-disable-line import/no-unresolved
+import QueueIcon from '../../../svg/queue.svg?react';
 import QueueList from '../QueueList.jsx';
 import { useState } from 'react';
 

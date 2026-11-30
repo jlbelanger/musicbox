@@ -2,7 +2,7 @@ import '../../css/components/Queue.css';
 import { removeFromQueue, selectUpcomingSongs } from '../slices/app.js';
 import { useDispatch, useSelector } from 'react-redux';
 import PropTypes from 'prop-types';
-import XIcon from '../../svg/x.svg?react'; // eslint-disable-line import/no-unresolved
+import XIcon from '../../svg/x.svg?react';
 
 export default function QueueList({ className = '' }) {
 	const dispatch = useDispatch();

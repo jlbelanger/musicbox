@@ -1,6 +1,6 @@
 import { previousSong, selectCurrentQueueIndex } from '../../slices/app.js';
 import { useDispatch, useSelector } from 'react-redux';
-import PreviousIcon from '../../../svg/previous.svg?react'; // eslint-disable-line import/no-unresolved
+import PreviousIcon from '../../../svg/previous.svg?react';
 import Storage from '../../helpers/Storage.js';
 
 export default function Previous() {

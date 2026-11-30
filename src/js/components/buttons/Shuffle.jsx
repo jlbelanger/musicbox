@@ -1,6 +1,6 @@
 import { selectShuffle, toggleShuffle } from '../../slices/app.js';
 import { useDispatch, useSelector } from 'react-redux';
-import ShuffleIcon from '../../../svg/shuffle.svg?react'; // eslint-disable-line import/no-unresolved
+import ShuffleIcon from '../../../svg/shuffle.svg?react';
 import Storage from '../../helpers/Storage.js';
 
 export default function Shuffle() {

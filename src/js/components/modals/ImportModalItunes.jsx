@@ -1,5 +1,5 @@
 import importItunes from '../../helpers/import.js';
-import LoadingIcon from '../../../svg/loading.svg?react'; // eslint-disable-line import/no-unresolved
+import LoadingIcon from '../../../svg/loading.svg?react';
 import { useState } from 'react';
 
 export default function ImportModalItunes() {

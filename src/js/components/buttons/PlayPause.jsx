@@ -1,8 +1,8 @@
 import '../../../css/components/buttons/PlayPause.css';
 import { selectIsPlaying, togglePlayback } from '../../slices/app.js';
 import { useDispatch, useSelector } from 'react-redux';
-import PauseIcon from '../../../svg/pause.svg?react'; // eslint-disable-line import/no-unresolved
-import PlayIcon from '../../../svg/play.svg?react'; // eslint-disable-line import/no-unresolved
+import PauseIcon from '../../../svg/pause.svg?react';
+import PlayIcon from '../../../svg/play.svg?react';
 
 export default function PlayPause() {
 	const dispatch = useDispatch();

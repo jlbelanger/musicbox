@@ -9,7 +9,7 @@ import TabFrame from '../TabFrame.jsx';
 import Text from '../inputs/Text.jsx';
 import { updateSong } from '../../helpers/update.js';
 import { useState } from 'react';
-import XIcon from '../../../svg/x.svg?react'; // eslint-disable-line import/no-unresolved
+import XIcon from '../../../svg/x.svg?react';
 
 export default function SongModal() {
 	const dispatch = useDispatch();
