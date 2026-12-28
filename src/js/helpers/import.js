@@ -1,4 +1,4 @@
-import plist from 'plist';
+import { parse } from 'plist';
 
 // eslint-disable-next-line @stylistic/no-extra-parens
 const getStringProperty = (data, key, defaultValue = null) => (Object.hasOwn(data, key) ? data[key] : defaultValue);
@@ -20,7 +20,7 @@ export default (file) =>
 		reader.readAsText(file);
 	})
 		.then((xml) => {
-			const json = plist.parse(xml);
+			const json = parse(xml);
 			const output = {
 				plays: {},
 				skips: {},

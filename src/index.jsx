@@ -13,7 +13,7 @@ import registerShortcuts from './js/shortcuts.js';
 import store from './js/store.js';
 import { StrictMode } from 'react';
 
-console.log('2026-01-03'); // eslint-disable-line no-console
+console.log('2026-12-27'); // eslint-disable-line no-console
 
 function initApp(data) {
 	let hasJson = false;
