@@ -20,7 +20,6 @@
 		"start:electron": "npx electron .",
 		"start:react": "vite --host 127.0.0.1",
 		"build": "vite build",
-		"ci": "cp cypress.env.example.json cypress.env.json && npm run lint",
 		"dist": "electron-builder",
 		"fix:prettier": "npx prettier --config node_modules/@jlbelanger/ci/.prettierrc . --write",
 		"lint": "npm run lint:css && npm run lint:js && npm run lint:prettier",

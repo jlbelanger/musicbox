@@ -10,5 +10,5 @@ jobs:
           node-version: '26'
       - uses: actions/checkout@v7
       - run: npm ci --no-audit
-      - run: npm run ci
+      - run: npm run lint
       - run: npm run test:js
